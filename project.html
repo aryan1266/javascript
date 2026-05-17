@@ -15,7 +15,8 @@
     </button>
     <button class="add-to-cart"
     onclick="
-    order= order+1;
+    order ++;
+    // ++ is a way to write order +1
     console.log(`Cart quantity:${order}`);
     "
     >
@@ -27,12 +28,14 @@
       +2
     </button>
     <button class="+3" onclick="
-    order= order +3;
+    order +=3;
+    //  a way to write order +3
     console.log(`Cart quantity :${order}`)">
-      +3
+      +3 
     </button>
     <button class="reset" onclick="
     order=0;
+
     console.log(`Cart quantity :${order}`);
     alert('Cart has been reset.');
     ">
@@ -42,6 +45,19 @@
 
     <script>
       let order=0;
+
+      console.log(typeof 'meow');
+      console.log(typeof 12);
+      // best ways to name variables
+      // cartQuantity (this called camelCase)
+      // CartQuantity (this called PascalCase)
+      // they both same , we just use camelcase the most. 
+      //kebab-case , we dont use it in js, we just use it html,csss and in naming folders and files
+      //snake_case, this use it in differennt languages, not in js thou
+
+
+      // to make variables, we use (let, const and var) by default use const, as we cant change its value later, but if we need to change value later , just use let, var was used in earlier versions, but now we dont
+
 
     </script>
   </body>
