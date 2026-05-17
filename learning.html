@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      learning js
+    </title>
+    <style>
+     p{
+      font-family: sans-serif;
+     }
+     .add{
+     background-color: yellow;
+     padding: 6px;
+     }
+     .buy-now{
+      background-color: orange;
+      padding:6px;
+     }
+          .press-me{
+        border: none;
+        background-color: red;
+        width: 100px;
+        height: 100px;
+        border-radius: 50px;
+        font-weight: bold;
+        font-size: 25px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        }
+      .round-button{
+        background-color: rgb(247, 58, 58);
+        height: 150px;
+        width: 150px;
+        border-radius: 75px;
+        align-items: center;
+        /* ye or item justify content dono means to center the inbetween things  */
+        justify-content: center;
+        justify-self: center;
+        display: flex;
+      }
+        
+    </style>
+  </head>
+  <body>
+   <!-- strings have 3 ways to inset 
+   1st is '....' -->
+
+<!-- 2nd way is using "..." we usually use single quote, but we use double if single is already used in text like 'i'm cute' it wont work
+but "i'm cute" it works
+also we have 4 types of character 1. letters , 2. numbers , 3. symbols (!,@,#), 4. escape character(\, ' ) they used for making gaps like (i \'m cute)
+also there is a character for new line ('some\ntext') this is (some '2nd line' text) -->
+
+
+
+
+
+    <p>
+      Adults Plain Cotton T-Shirt
+    </p>
+    <p>
+      Price:$7.99
+    </p>
+    <button class="add" onclick="alert('Added')">
+      Add to cart
+    </button>
+    <Button class="buy-now" onclick="
+    
+   console.log('loading...')
+    alert('Purchased')
+    " >
+      Buy now
+    </Button>
+
+    <div class="round-button">
+       <button class="press-me" onclick="
+      console.log('sochne de..');
+      alert('or koi kaam ni h ky?');
+     "
+     >
+      Press Me
+    </button>
+    </div>
+   
+    <script>
+       
+      // for writing (Items (2): $28.94)
+      // we write ( 'Items'('+(1+1)+'): $ ' + (2095+799)/100)
+      // see it as bracet then */ then +-, order. then it will make sense 
+
+      // also to simpify it we have (`..`)
+      // like , now we write it as (`items (${1+1}): $${(2095+799)/100}`)
+      // look its easier than last one, also try to undersstand it as a tool by which we can add values to string directly with `` and ${value yha pe}.
+    
+   
+    </script>
+
+  </body>
+
+</html>

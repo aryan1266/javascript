@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Orders
+    </title>
+    <style>
+
+    </style>
+  </head>
+  <body>
+    <p>Cart Quantity</p>
+    <button class="show-quantity" onclick="console.log(`Cart quantity :${order}`)">
+      Show Quantity
+    </button>
+    <button class="add-to-cart"
+    onclick="
+    order= order+1;
+    console.log(`Cart quantity:${order}`);
+    "
+    >
+      Add to Cart
+    </button>
+    <button class="+2" onclick="
+    order = order +2;
+    console.log(`Cart quantity :${order}`)">
+      +2
+    </button>
+    <button class="+3" onclick="
+    order= order +3;
+    console.log(`Cart quantity :${order}`)">
+      +3
+    </button>
+    <button class="reset" onclick="
+    order=0;
+    console.log(`Cart quantity :${order}`);
+    alert('Cart has been reset.');
+    ">
+      Reset Cart
+    </button>
+    
+
+    <script>
+      let order=0;
+
+    </script>
+  </body>
+</html>
