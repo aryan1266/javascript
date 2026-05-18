@@ -41,6 +41,36 @@
     ">
       Reset Cart
     </button>
+    <button class="+4" onclick="
+    order += 4;
+    console.log(`Cart quantity :${order}`);
+    ">
+    +4
+  </button>
+  <button class="+5" onclick="
+  order +=5;
+  console.log(`Cart Quantity :${order}`);
+  ">
+  +5
+</button>
+<button class="remove" onclick="
+order--;
+console.log(`Cart quantity :${order}`);
+">
+Remove from Cart
+</button>
+<button class="-2" onclick="
+order-=2;
+console.log(`Cart Quantity :${order}`);
+">
+-2
+</button>
+<button class="-3" onclick="
+order-=3;
+console.log(`Cart Quantity :${order}`);
+">
+-3
+</button>
     
 
     <script>
@@ -48,7 +78,8 @@
 
       console.log(typeof 'meow');
       console.log(typeof 12);
-      // best ways to name variables
+
+      <!-- // best ways to name variables
       // cartQuantity (this called camelCase)
       // CartQuantity (this called PascalCase)
       // they both same , we just use camelcase the most. 
@@ -56,7 +87,7 @@
       //snake_case, this use it in differennt languages, not in js thou
 
 
-      // to make variables, we use (let, const and var) by default use const, as we cant change its value later, but if we need to change value later , just use let, var was used in earlier versions, but now we dont
+      // to make variables, we use (let, const and var) by default use const, as we cant change its value later, but if we need to change value later , just use let, var was used in earlier versions, but now we dont -->
 
 
     </script>
